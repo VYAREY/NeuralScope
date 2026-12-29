@@ -1,0 +1,17 @@
+NeuralScope 0.3.2
+
+Extract the entire folder. Open Start.html in a desktop browser.
+Training starts immediately. Click an edge or a point on the decision map.
+Use Panels to show every chart or keep only Loss.
+Use the sliders icon for colors, shapes and rendering.
+
+Click Lab above the graph or open Lab.html. The recording starts paused
+at step 32. Move the timeline to zero and press Start to replay it.
+
+For a live Python run, use Start.bat on Windows or Start.command on macOS.
+From a terminal, run python3 app/train.py and keep the terminal open.
+Use the full address printed there if a window does not open.
+For phone access, click the phone icon on the computer and enable access.
+Only use a trusted network. Press Ctrl+C to stop the server.
+
+Read README.md for the full guide. See docs/PYTORCH.md for your own model.
